@@ -1,1 +1,1 @@
-the test demo URl is [Slot](http://atheos.xin/WebGL/index.html)
+the test demo URl is [Slot](http://atheos.xin/WebGL/Slot/index.html)
